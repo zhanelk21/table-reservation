@@ -1,0 +1,4 @@
+# Көшіріп, resources/db.properties деп атаңыз (db.properties git-ке жүктелмейді!)
+db.url=jdbc:postgresql://localhost:5432/restaurant
+db.user=postgres
+db.password=СІЗДІҢ_ҚҰПИЯСӨЗІҢІЗ

@@ -1,0 +1,10 @@
+# құпия баптаулар
+resources/db.properties
+db.properties
+# жинақтау нәтижелері
+out/
+target/
+*.class
+# IDE
+.idea/
+*.iml
